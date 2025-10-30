@@ -1,0 +1,2 @@
+%windir%\system32\inetsrv\appcmd.exe add backup "5-6-2020"
+xcopy "C:\web_server\www" "F:\backupss" /i /s /y
